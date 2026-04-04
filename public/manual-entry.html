@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Job Entry - Job Tracker</title>
+    <link rel="stylesheet" href="/css/style.css?v=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="auth-icon">
+                    <i class="fas fa-edit"></i>
+                </div>
+                <h1>Manual Job Entry</h1>
+                <p>Please fill in the job details manually</p>
+                <div id="error-message" class="error-message" style="display: none;"></div>
+            </div>
+
+            <form id="manual-entry-form" class="auth-form">
+                <input type="hidden" id="slot" name="slot" value="0"> <!-- Hidden slot input -->
+                <div class="form-group">
+                    <label for="title" class="form-label">
+                        <i class="fas fa-briefcase"></i>
+                        Job Title
+                    </label>
+                    <input type="text" id="title" name="title" required 
+                           class="form-input" placeholder="Enter job title">
+                </div>
+
+                <div class="form-group">
+                    <label for="company" class="form-label">
+                        <i class="fas fa-building"></i>
+                        Company Name
+                    </label>
+                    <input type="text" id="company" name="company" required 
+                           class="form-input" placeholder="Enter company name">
+                </div>
+
+                <div class="form-group" style="position: relative;">
+                    <label for="required-skills" class="form-label">
+                        <i class="fas fa-tags"></i>
+                        Required Skills (comma-separated)
+                    </label>
+                    <input type="text" id="required-skills" name="required_skills" 
+                           class="form-input" placeholder="e.g., Python, SQL, Data Analysis">
+                    <div id="manual-skill-suggestions-dropdown" class="skill-suggestions-dropdown"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="deadline" class="form-label">
+                        <i class="fas fa-calendar-alt"></i>
+                        Application Deadline
+                    </label>
+                    <input type="date" id="deadline" name="deadline" required 
+                           class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="link" class="form-label">
+                        <i class="fas fa-link"></i>
+                        Job Link
+                    </label>
+                    <input type="url" id="link" name="link" required 
+                           class="form-input" placeholder="https://...">
+                </div>
+
+                <div class="form-actions">
+                    <a href="/dashboard.html" class="cancel-btn">
+                        <i class="fas fa-times"></i>
+                        Cancel
+                    </a>
+                    <button type="submit" class="auth-btn">
+                        <i class="fas fa-save"></i>
+                        Save Job
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Get URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const link = urlParams.get('link');
+        let slot = parseInt(urlParams.get('slot'));
+        const errorMessage = urlParams.get('error'); // Get error message from URL
+        const requiredSkills = urlParams.get('required_skills'); // Get required skills from URL
+        
+        // Ensure slot is a valid number; default to 0 if NaN
+        if (isNaN(slot)) {
+            slot = 0; 
+        }
+        
+        // Set the hidden slot input value
+        document.getElementById('slot').value = slot;
+        
+        // Display error message if present
+        if (errorMessage) {
+            const errorDiv = document.getElementById('error-message');
+            errorDiv.textContent = errorMessage;
+            errorDiv.style.display = 'flex';
+        }
+        
+        // Set the link value if provided
+        if (link) {
+            document.getElementById('link').value = link;
+        }
+
+        // Set the required skills value if provided
+        if (requiredSkills) {
+            document.getElementById('required-skills').value = decodeURIComponent(requiredSkills);
+        }
+
+        // Skill suggestion functionality
+        async function setupManualSkillSuggestions() {
+            const skillInput = document.getElementById('required-skills');
+            const dropdown = document.getElementById('manual-skill-suggestions-dropdown');
+            
+            if (skillInput && dropdown) {
+                skillInput.addEventListener('input', async function() {
+                    const query = this.value.split(',').pop().trim();
+                    if (query.length >= 2) {
+                        try {
+                            const response = await fetch(`/api/suggest-skills?query=${encodeURIComponent(query)}`);
+                            if (response.ok) {
+                                const suggestions = await response.json();
+                                showManualSkillSuggestions(suggestions, dropdown, skillInput);
+                            }
+                        } catch (error) {
+                            console.error('Error fetching skill suggestions:', error);
+                        }
+                    } else {
+                        dropdown.style.display = 'none';
+                    }
+                });
+            }
+        }
+
+        function showManualSkillSuggestions(suggestions, dropdown, input) {
+            if (suggestions.length === 0) {
+                dropdown.style.display = 'none';
+                return;
+            }
+
+            dropdown.innerHTML = '';
+            suggestions.forEach(skill => {
+                const item = document.createElement('div');
+                item.className = 'suggestion-item';
+                item.textContent = skill;
+                item.onclick = () => {
+                    const values = input.value.split(',');
+                    values[values.length - 1] = skill;
+                    input.value = values.join(', ') + ', ';
+                    dropdown.style.display = 'none';
+                };
+                dropdown.appendChild(item);
+            });
+
+            dropdown.style.display = 'block';
+        }
+
+        // Initialize skill suggestions when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            setupManualSkillSuggestions();
+        });
+        
+        document.getElementById('manual-entry-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const jobData = {
+                title: formData.get('title'),
+                company: formData.get('company'),
+                deadline: formData.get('deadline'),
+                link: formData.get('link'),
+                slot: parseInt(formData.get('slot')),
+                required_skills: formData.get('required_skills').split(',').map(skill => skill.trim()).filter(skill => skill !== '') // Split and clean skills
+            };
+            
+            try {
+                const response = await fetch('/api/manual-entry', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(jobData)
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    window.location.href = '/dashboard.html';
+                } else {
+                    alert(data.error || 'Failed to save job');
+                }
+            } catch (error) {
+                alert('Network error. Please try again.');
+            }
+        });
+    </script>
+
+    <script>
+        // Load saved dark mode preference automatically
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedDarkMode = localStorage.getItem('darkMode');
+            
+            if (savedDarkMode === 'true') {
+                document.body.classList.add('dark-mode');
+            }
+        });
+    </script>
+</body>
+</html> 

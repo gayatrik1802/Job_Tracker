@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Resume - HuntBoard</title>
+    <link rel="stylesheet" href="/css/style.css?v=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .resume-upload-container {
+            max-width: 600px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(159, 122, 234, 0.3);
+            border: 2px solid rgba(159, 122, 234, 0.4);
+        }
+
+        .resume-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .resume-header h1 {
+            color: #2d3748;
+            font-size: 2rem;
+            font-weight: 600;
+            margin: 0 0 0.5rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .resume-header i {
+            color: #9f7aea;
+        }
+
+        .resume-status {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(159, 122, 234, 0.1);
+            border-radius: 8px;
+            border: 1px solid rgba(159, 122, 234, 0.2);
+            text-align: center;
+        }
+
+        .upload-area {
+            border: 2px dashed rgba(159, 122, 234, 0.5);
+            border-radius: 12px;
+            padding: 3rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin-bottom: 2rem;
+        }
+
+        .upload-area:hover {
+            border-color: #9f7aea;
+            background: rgba(159, 122, 234, 0.05);
+        }
+
+        .upload-icon {
+            font-size: 4rem;
+            color: #9f7aea;
+            margin-bottom: 1rem;
+        }
+
+        .upload-text {
+            color: #4a5568;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .upload-subtext {
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        .resume-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1rem;
+            text-decoration: none;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #9f7aea 0%, #805ad5 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(159, 122, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #4299e1 0%, #007bff 100%);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(66, 153, 225, 0.4);
+        }
+
+        .btn-danger {
+            background: rgba(229, 62, 62, 0.1);
+            color: #e53e3e;
+            border: 1px solid rgba(229, 62, 62, 0.2);
+        }
+
+        .btn-danger:hover {
+            background: rgba(229, 62, 62, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 2rem;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-briefcase"></i>
+                    HuntBoard
+                </h1>
+                <nav class="nav">
+                    <a href="/dashboard.html" class="nav-link">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Dashboard
+                    </a>
+                    <a href="/api/logout" class="nav-link">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Logout
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="resume-upload-container">
+                <a href="/dashboard.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Dashboard
+                </a>
+
+                <div class="resume-header">
+                    <h1><i class="fas fa-file-alt"></i> My Resume</h1>
+                    <p>Upload and manage your resume for job applications</p>
+                </div>
+
+                <div id="resume-status" class="resume-status">
+                    <p>Loading resume status...</p>
+                </div>
+
+                <div class="upload-area" onclick="openFileUpload()">
+                    <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                    <div class="upload-text">Click to upload your resume</div>
+                    <div class="upload-subtext">Supported formats: PDF, DOC, DOCX (Max 5MB)</div>
+                </div>
+
+                <div class="resume-actions">
+                    <button class="btn btn-primary" onclick="openFileUpload()">
+                        <i class="fas fa-upload"></i>
+                        Upload New Resume
+                    </button>
+                    <button class="btn btn-secondary" onclick="viewResume()" id="view-btn" style="display: none;">
+                        <i class="fas fa-eye"></i>
+                        View Resume
+                    </button>
+                    <button class="btn btn-danger" onclick="deleteResume()" id="delete-btn" style="display: none;">
+                        <i class="fas fa-trash"></i>
+                        Delete Resume
+                    </button>
+                </div>
+
+                <input type="file" id="file-input" accept=".pdf,.doc,.docx" style="display: none;"
+                    onchange="handleFileUpload(event)">
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Check authentication
+        async function checkAuth() {
+            try {
+                const response = await fetch('/api/check-auth');
+                if (!response.ok) {
+                    window.location.href = '/login.html';
+                }
+            } catch (error) {
+                window.location.href = '/login.html';
+            }
+        }
+
+        // Open file upload dialog
+        function openFileUpload() {
+            document.getElementById('file-input').click();
+        }
+
+        // Handle file upload
+        async function handleFileUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            // Validate file type
+            const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('Please select a PDF, DOC, or DOCX file.');
+                return;
+            }
+
+            // Validate file size (5MB limit)
+            const maxSize = 5 * 1024 * 1024;
+            if (file.size > maxSize) {
+                alert('File size must be less than 5MB.');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('resume', file);
+
+            // Show loading
+            const statusDiv = document.getElementById('resume-status');
+            statusDiv.innerHTML = '<p><i class="fas fa-spinner fa-spin"></i> Uploading resume...</p>';
+
+            try {
+                const response = await fetch('/api/resume/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume uploaded successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to upload resume: ' + (data.error || 'Unknown error'));
+                    loadResumeStatus();
+                }
+            } catch (error) {
+                console.error('Error uploading resume:', error);
+                alert('Network error. Please try again.');
+                loadResumeStatus();
+            } finally {
+                // Clear the file input
+                event.target.value = '';
+            }
+        }
+
+        // Load resume status
+        async function loadResumeStatus() {
+            try {
+                const response = await fetch('/api/resume');
+                const data = await response.json();
+
+                const statusDiv = document.getElementById('resume-status');
+                const viewBtn = document.getElementById('view-btn');
+                const deleteBtn = document.getElementById('delete-btn');
+
+                if (data.success && data.resume) {
+                    statusDiv.innerHTML = `
+                        <p><strong>Current Resume:</strong> ${data.resume.filename}</p>
+                        <p><small>Uploaded: ${new Date(data.resume.upload_date).toLocaleDateString()}</small></p>
+                    `;
+                    viewBtn.style.display = 'flex';
+                    deleteBtn.style.display = 'flex';
+                } else {
+                    statusDiv.innerHTML = '<p>No resume uploaded yet</p>';
+                    viewBtn.style.display = 'none';
+                    deleteBtn.style.display = 'none';
+                }
+            } catch (error) {
+                console.error('Error loading resume status:', error);
+                document.getElementById('resume-status').innerHTML = '<p>Error loading resume status</p>';
+            }
+        }
+
+        // View resume
+        async function viewResume() {
+            try {
+                const response = await fetch('/api/resume/view');
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    window.open(url, '_blank');
+                } else {
+                    alert('Failed to load resume.');
+                }
+            } catch (error) {
+                console.error('Error viewing resume:', error);
+                alert('Error loading resume.');
+            }
+        }
+
+        // Delete resume
+        async function deleteResume() {
+            if (!confirm('Are you sure you want to delete your resume?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/resume', {
+                    method: 'DELETE'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume deleted successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to delete resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error deleting resume:', error);
+                alert('Network error. Please try again.');
+            }
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', async function () {
+            await checkAuth();
+            loadResumeStatus();
+        });
+    </script>
+
+    <script>
+        // Load saved dark mode preference automatically
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedDarkMode = localStorage.getItem('darkMode');
+            
+            if (savedDarkMode === 'true') {
+                document.body.classList.add('dark-mode');
+            }
+        });
+    </script>
+</body>
+
+</html>

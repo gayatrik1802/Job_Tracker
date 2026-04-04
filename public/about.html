@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Job Tracker</title>
+    <link rel="stylesheet" href="/css/style.css?v=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo"><a href="index.html">Job Tracker</a></h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about-us-content">
+        <section id="about">
+            <div class="container">
+                <h2>About Our Website</h2>
+                <p>Welcome to Job Tracker, your ultimate solution for managing and tracking your dream job applications. Our platform is designed to simplify your job search process, ensuring you stay organized and never miss an opportunity.</p>
+                <p>We understand the challenges of job hunting in today's competitive landscape. That's why we've built a robust and intuitive tool that helps you:</p>
+                <ul>
+                    <li><strong>Track Applications:</strong> Keep a detailed record of every job you apply for, including application dates, company names, job titles, and statuses.</li>
+                    <li><strong>Organize Deadlines:</strong> Set reminders for application deadlines, interviews, and follow-ups to stay on top of your schedule.</li>
+                    <li><strong>Centralize Information:</strong> Store all relevant job details, cover letters, resumes, and contacts in one secure location.</li>
+                    <li><strong>Gain Insights:</strong> Visualize your application progress with insightful dashboards and reports, helping you identify what's working and what's not.</li>
+                </ul>
+                <p>Our mission is to empower job seekers by providing the tools they need to navigate their career journey effectively. Whether you're a recent graduate, a seasoned professional, or somewhere in between, Job Tracker is here to support you in landing your dream job.</p>
+                <p>Join our community today and take the first step towards a more organized and successful job search!</p>
+                <p class="back-to-home"><a href="index.html">Back to Home</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 JobHunt. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Load saved dark mode preference automatically
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedDarkMode = localStorage.getItem('darkMode');
+            
+            if (savedDarkMode === 'true') {
+                document.body.classList.add('dark-mode');
+            }
+        });
+    </script>
+</body>
+</html>

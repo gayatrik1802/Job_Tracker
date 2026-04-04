@@ -1,0 +1,46 @@
+services:
+  # Main Node.js application
+  - type: web
+    name: job-tracker-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DB_HOST
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_PORT
+        value: 3306
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: PARSER_SERVICE_URL
+        value: https://job-tracker-parser.onrender.com
+
+  # Python parser service
+  - type: web
+    name: job-tracker-parser
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn parser_service:app --bind 0.0.0.0:$PORT --timeout 120 --workers 2
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.16
+      - key: PORT
+        value: 10000
+
+databases:
+  - name: job-tracker-db
+    databaseName: job_tracker
+    user: job_tracker_user
+    plan: free 

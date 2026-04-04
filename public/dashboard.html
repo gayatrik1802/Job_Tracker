@@ -1,0 +1,1935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Tracker Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css?v=2.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-briefcase"></i>
+                    HuntBoard
+                </h1>
+                <nav class="nav">
+                    <label class="theme-switch">
+                        <input type="checkbox" class="theme-switch__checkbox" onclick="toggleDarkMode()">
+                        <div class="theme-switch__container">
+                            <div class="theme-switch__clouds"></div>
+                            <div class="theme-switch__stars-container">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 55" fill="none">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M135.831 3.00688C135.055 3.85027 134.111 4.29946 133 4.35447C134.111 4.40947 135.055 4.85867 135.831 5.71123C136.607 6.55462 136.996 7.56303 136.996 8.72727C136.996 7.95722 137.172 7.25134 137.525 6.59129C137.886 5.93124 138.372 5.39954 138.98 5.00535C139.598 4.60199 140.268 4.39114 141 4.35447C139.88 4.2903 138.936 3.85027 138.16 3.00688C137.384 2.16348 136.996 1.16425 136.996 0C136.996 1.16425 136.607 2.16348 135.831 3.00688ZM31 23.3545C32.1114 23.2995 33.0551 22.8503 33.8313 22.0069C34.6075 21.1635 34.9956 20.1642 34.9956 19C34.9956 20.1642 35.3837 21.1635 36.1599 22.0069C36.9361 22.8503 37.8798 23.2903 39 23.3545C38.2679 23.3911 37.5976 23.602 36.9802 24.0053C36.3716 24.3995 35.8864 24.9312 35.5248 25.5913C35.172 26.2513 34.9956 26.9572 34.9956 27.7273C34.9956 26.563 34.6075 25.5546 33.8313 24.7112C33.0551 23.8587 32.1114 23.4095 31 23.3545ZM0 36.3545C1.11136 36.2995 2.05513 35.8503 2.83131 35.0069C3.6075 34.1635 3.99559 33.1642 3.99559 32C3.99559 33.1642 4.38368 34.1635 5.15987 35.0069C5.93605 35.8503 6.87982 36.2903 8 36.3545C7.26792 36.3911 6.59757 36.602 5.98015 37.0053C5.37155 37.3995 4.88644 37.9312 4.52481 38.5913C4.172 39.2513 3.99559 39.9572 3.99559 40.7273C3.99559 39.563 3.6075 38.5546 2.83131 37.7112C2.05513 36.8587 1.11136 36.4095 0 36.3545ZM56.8313 24.0069C56.0551 24.8503 55.1114 25.2995 54 25.3545C55.1114 25.4095 56.0551 25.8587 56.8313 26.7112C57.6075 27.5546 57.9956 28.563 57.9956 29.7273C57.9956 28.9572 58.172 28.2513 58.5248 27.5913C58.8864 26.9312 59.3716 26.3995 59.9802 26.0053C60.5976 25.602 61.2679 25.3911 62 25.3545C60.8798 25.2903 59.9361 24.8503 59.1599 24.0069C58.3837 23.1635 57.9956 22.1642 57.9956 21C57.9956 22.1642 57.6075 23.1635 56.8313 24.0069ZM81 25.3545C82.1114 25.2995 83.0551 24.8503 83.8313 24.0069C84.6075 23.1635 84.9956 22.1642 84.9956 21C84.9956 22.1642 85.3837 23.1635 86.1599 24.0069C86.9361 24.8503 87.8798 25.2903 89 25.3545C88.2679 25.3911 87.5976 25.602 86.9802 26.0053C86.3716 26.3995 85.8864 26.9312 85.5248 27.5913C85.172 28.2513 84.9956 28.9572 84.9956 29.7273C84.9956 28.563 84.6075 27.5546 83.8313 26.7112C83.0551 25.8587 82.1114 25.4095 81 25.3545ZM136 36.3545C137.111 36.2995 138.055 35.8503 138.831 35.0069C139.607 34.1635 139.996 33.1642 139.996 32C139.996 33.1642 140.384 34.1635 141.16 35.0069C141.936 35.8503 142.88 36.2903 144 36.3545C143.268 36.3911 142.598 36.602 141.98 37.0053C141.372 37.3995 140.886 37.9312 140.525 38.5913C140.172 39.2513 139.996 39.9572 139.996 40.7273C139.996 39.563 139.607 38.5546 138.831 37.7112C138.055 36.8587 137.111 36.4095 136 36.3545ZM101.831 49.0069C101.055 49.8503 100.111 50.2995 99 50.3545C100.111 50.4095 101.055 50.8587 101.831 51.7112C102.607 52.5546 102.996 53.563 102.996 54.7273C102.996 53.9572 103.172 53.2513 103.525 52.5913C103.886 51.9312 104.372 51.3995 104.98 51.0053C105.598 50.602 106.268 50.3911 107 50.3545C105.88 50.2903 104.936 49.8503 104.16 49.0069C103.384 48.1635 102.996 47.1642 102.996 46C102.996 47.1642 102.607 48.1635 101.831 49.0069Z" fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <div class="theme-switch__circle-container">
+                                <div class="theme-switch__sun-moon-container">
+                                    <div class="theme-switch__moon">
+                                        <div class="theme-switch__spot"></div>
+                                        <div class="theme-switch__spot"></div>
+                                        <div class="theme-switch__spot"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </label>
+                    <div class="notification-bell" id="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge" id="notification-badge" style="display: none;">0</span>
+                        <div class="notification-dropdown" id="notification-dropdown">
+                            <div class="notification-header">
+                                <h4>Upcoming Deadlines</h4>
+                            </div>
+                            <div class="notification-list" id="notification-list">
+                                <!-- Notifications will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/api/logout" class="nav-link" id="logout-btn">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Logout
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Search and Filter Bar -->
+            <div class="filter-bar">
+                <input type="text" id="search-input" placeholder="Search by company, title, skills...">
+                <select id="status-filter">
+                    <option value="">All Statuses</option>
+                    <option value="Open">Open</option>
+                    <option value="Closed">Closed</option>
+                </select>
+                <div id="filter-skills-display" class="skills-display-capsules"></div>
+                <input type="text" id="skill-filter-input" placeholder="Filter by skills (e.g., Python, SQL)">
+                <div id="filter-skill-suggestions-dropdown" class="skill-suggestions-dropdown"></div>
+                <button class="apply-filters-btn" onclick="handleApplyFilters()">
+                    <i class="fas fa-filter"></i> Apply Filters
+                </button>
+            </div>
+
+
+
+            <!-- Application Section -->
+            <section id="applications-section" class="dashboard-section">
+                <div class="dashboard-header">
+                    <h2>Your Job Applications</h2>
+                    <div class="dashboard-buttons">
+                        <button class="add-new-btn" onclick="showAddCard()">
+                            <i class="fas fa-plus"></i>
+                            Add New Job
+                        </button>
+                        <button class="manage-skills-btn" onclick="showManageSkillsModal()">
+                            <i class="fas fa-cogs"></i>
+                            Manage Skills
+                        </button>
+                        <button class="recommendations-btn" onclick="showRecommendedJobsModal()">
+                            <i class="fas fa-lightbulb"></i>
+                            Recommended Jobs
+                        </button>
+                    </div>
+                </div>
+                <div class="dashboard-menu">
+                    <button class="menu-item active" id="show-applications-btn">
+                        <i class="fas fa-list-alt"></i> Job Listings
+                    </button>
+                    <button class="menu-item" id="show-calendar-btn" onclick="window.location.href='/calendar.html'">
+                        <i class="fas fa-calendar-alt"></i> Calendar View
+                    </button>
+                </div>
+                <div class="jobs-grid" id="applications-grid">
+                    <!-- Applications will be loaded dynamically -->
+                </div>
+
+                <div id="pagination-controls" class="pagination-controls"></div>
+
+                <!-- Add Job Modal -->
+                <div id="add-card-modal" class="modal" style="display: none;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Add New Job</h3>
+                            <button class="close-btn" onclick="hideAddCard()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Paste a job link to automatically parse details</p>
+                            <form class="add-job-form" onsubmit="addJob(event)">
+                                <div class="input-group">
+                                    <input type="url" name="link" placeholder="https://..." required
+                                        class="job-link-input">
+                                </div>
+                                <div class="input-group" style="position: relative;">
+                                    <div id="add-job-skills-display" class="skills-display-capsules"></div>
+                                    <input type="text" id="add-job-skills-input" name="required_skills_temp"
+                                        placeholder="Add Skills (comma-separated)"
+                                        class="skills-input skills-input-temp">
+                                    <div id="add-job-skill-suggestions-dropdown" class="skill-suggestions-dropdown">
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="cancel-btn" onclick="hideAddCard()">
+                                        <i class="fas fa-times"></i>
+                                        Cancel
+                                    </button>
+                                    <button type="submit" class="add-btn">
+                                        <i class="fas fa-plus"></i>
+                                        Add Job
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manage Skills Modal -->
+                <div id="manage-skills-modal" class="modal" style="display: none;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Manage Your Skills</h3>
+                            <button class="close-btn" onclick="hideManageSkillsModal()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="add-skill-form" class="form-inline" style="position: relative;">
+                                <input type="text" id="skill-name-input" placeholder="e.g., Python, SQL" required>
+                                <div id="skill-suggestions-dropdown" class="skill-suggestions-dropdown"></div>
+                                <select id="skill-level-select">
+                                    <option value="">Select Level (Optional)</option>
+                                    <option value="Beginner">Beginner</option>
+                                    <option value="Intermediate">Intermediate</option>
+                                    <option value="Advanced">Advanced</option>
+                                    <option value="Expert">Expert</option>
+                                </select>
+                                <button type="submit" class="add-skill-btn">
+                                    <i class="fas fa-plus"></i> Add Skill
+                                </button>
+                            </form>
+                            <div id="skills-list" class="skills-list">
+                                <!-- Skills will be loaded dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommended Jobs Modal -->
+                <div id="recommended-jobs-modal" class="modal" style="display: none;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Recommended Jobs</h3>
+                            <button class="close-btn" onclick="hideRecommendedJobsModal()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div id="recommendations-list" class="unapplied-jobs-grid">
+                                <!-- Recommended jobs will be loaded dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resume Upload Modal -->
+                <div id="resume-upload-modal" class="modal" style="display: none;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Upload Your Resume</h3>
+                            <button class="close-btn" onclick="hideResumeUploadModal()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div id="current-resume-section" style="display: none;">
+                                <div class="current-resume-info">
+                                    <h4>Current Resume</h4>
+                                    <div class="resume-details">
+                                        <i class="fas fa-file-pdf"></i>
+                                        <span id="current-resume-name">No resume uploaded</span>
+                                        <span id="current-resume-date"></span>
+                                    </div>
+                                    <div class="resume-actions">
+                                        <button class="view-resume-btn" onclick="viewCurrentResume()">
+                                            <i class="fas fa-eye"></i>
+                                            View
+                                        </button>
+                                        <button class="delete-resume-btn" onclick="deleteCurrentResume()">
+                                            <i class="fas fa-trash"></i>
+                                            Delete
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <form id="resume-upload-form" enctype="multipart/form-data">
+                                <div class="upload-area" id="upload-area">
+                                    <div class="upload-content">
+                                        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                                        <h4>Drop your resume here or click to browse</h4>
+                                        <p>Supported formats: PDF, DOC, DOCX (Max 5MB)</p>
+                                        <input type="file" id="resume-file" name="resume" accept=".pdf,.doc,.docx"
+                                            style="display: none;">
+                                        <button type="button" class="browse-btn"
+                                            onclick="document.getElementById('resume-file').click()">
+                                            <i class="fas fa-folder-open"></i>
+                                            Browse Files
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div id="file-preview" class="file-preview" style="display: none;">
+                                    <div class="file-info">
+                                        <i class="fas fa-file-pdf file-icon"></i>
+                                        <div class="file-details">
+                                            <span class="file-name"></span>
+                                            <span class="file-size"></span>
+                                        </div>
+                                        <button type="button" class="remove-file-btn" onclick="removeSelectedFile()">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="button" class="cancel-btn" onclick="hideResumeUploadModal()">
+                                        <i class="fas fa-times"></i>
+                                        Cancel
+                                    </button>
+                                    <button type="submit" class="upload-btn" id="upload-btn" disabled>
+                                        <i class="fas fa-upload"></i>
+                                        Upload Resume
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Include the skill progress JavaScript -->
+    <script src="/js/skill-progress.js"></script>
+
+    <script>
+        console.log('Dashboard script loading...');
+
+        // Global variables
+        let applications = [];
+        let currentPage = 0;
+        const CARDS_PER_PAGE = 12;
+        let totalPages = 0;
+        let allApplications = [];
+        let displayedApplications = [];
+        let currentFilterSkills = [];
+        let currentUser = null;
+        let userSkills = [];
+        let currentAddJobSkills = [];
+
+        // Global functions - defined first to ensure they're available
+        function showAddCard() {
+            console.log('showAddCard called');
+            document.getElementById('add-card-modal').style.display = 'flex';
+            
+            // Clear the form
+            const form = document.querySelector('#add-card-modal form');
+            if (form) form.reset();
+            
+            // Clear skills array and display
+            currentAddJobSkills = [];
+            updateAddJobSkillsDisplay();
+            
+            // Clear the skills input field
+            const skillsInput = document.getElementById('add-job-skills-input');
+            if (skillsInput) skillsInput.value = '';
+            
+            // Clear any skill suggestions dropdown
+            const suggestionsDropdown = document.getElementById('add-job-skill-suggestions-dropdown');
+            if (suggestionsDropdown) suggestionsDropdown.innerHTML = '';
+            
+            console.log('Form and skills cleared for new job entry');
+        }
+
+        function hideAddCard() {
+            document.getElementById('add-card-modal').style.display = 'none';
+            
+            // Clear everything when hiding the modal
+            const form = document.querySelector('#add-card-modal form');
+            if (form) form.reset();
+            
+            currentAddJobSkills = [];
+            updateAddJobSkillsDisplay();
+            
+            const skillsInput = document.getElementById('add-job-skills-input');
+            if (skillsInput) skillsInput.value = '';
+            
+            const suggestionsDropdown = document.getElementById('add-job-skill-suggestions-dropdown');
+            if (suggestionsDropdown) suggestionsDropdown.innerHTML = '';
+            
+            console.log('Modal hidden and form cleared');
+        }
+
+        function showManageSkillsModal() {
+            console.log('showManageSkillsModal called');
+            document.getElementById('manage-skills-modal').style.display = 'flex';
+            loadSkills();
+        }
+
+        function hideManageSkillsModal() {
+            document.getElementById('manage-skills-modal').style.display = 'none';
+        }
+
+        async function showRecommendedJobsModal() {
+            console.log('showRecommendedJobsModal called');
+            document.getElementById('recommended-jobs-modal').style.display = 'flex';
+            await loadRecommendedJobs();
+        }
+
+        async function loadRecommendedJobs() {
+            const recommendationsList = document.getElementById('recommendations-list');
+            recommendationsList.innerHTML = '<p>Loading job recommendations from multiple platforms...</p>';
+
+            try {
+                const response = await fetch('/api/recommendations');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch recommendations');
+                }
+
+                const data = await response.json();
+                console.log('Recommendations data:', data);
+
+                if (data.message) {
+                    recommendationsList.innerHTML = `<p class="info-message">${data.message}</p>`;
+                    return;
+                }
+
+                if (!data.jobPlatforms || data.jobPlatforms.length === 0) {
+                    recommendationsList.innerHTML = '<p class="info-message">No skills found. Add some skills to get job recommendations!</p>';
+                    return;
+                }
+
+                // Render job platform cards
+                recommendationsList.innerHTML = '';
+                data.jobPlatforms.forEach(platform => {
+                    const platformCard = createJobPlatformCard(platform);
+                    recommendationsList.appendChild(platformCard);
+                });
+
+            } catch (error) {
+                console.error('Error loading recommendations:', error);
+                recommendationsList.innerHTML = '<p class="error-message">Failed to load recommendations. Please try again.</p>';
+            }
+        }
+
+        function createJobPlatformCard(platform) {
+            const card = document.createElement('div');
+            card.className = 'job-platform-card';
+            
+            const skillsText = platform.skills.join(', ');
+            
+            card.innerHTML = `
+                <div class="platform-header">
+                    <div class="platform-icon">
+                        <i class="${platform.icon}"></i>
+                    </div>
+                    <h4>${platform.name}</h4>
+                </div>
+                <div class="platform-body">
+                    <p class="search-query"><strong>Searching for:</strong> ${skillsText}</p>
+                    <div class="skills-tags">
+                        ${platform.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                    </div>
+                </div>
+                <div class="platform-footer">
+                    <a href="${platform.searchUrl}" target="_blank" class="search-jobs-btn">
+                        <i class="fas fa-search"></i> Search Jobs on ${platform.name}
+                    </a>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        function hideRecommendedJobsModal() {
+            document.getElementById('recommended-jobs-modal').style.display = 'none';
+        }
+
+        function showResumeUploadModal() {
+            console.log('showResumeUploadModal called');
+            document.getElementById('resume-upload-modal').style.display = 'flex';
+            loadCurrentResume();
+        }
+
+        function hideResumeUploadModal() {
+            document.getElementById('resume-upload-modal').style.display = 'none';
+            resetUploadForm();
+        }
+
+        function handleApplyFilters() {
+            console.log('handleApplyFilters called');
+            const filterSkillsInput = document.getElementById('skill-filter-input');
+            const filterSkillsDisplay = document.getElementById('filter-skills-display');
+            if (filterSkillsInput) {
+                const newSkills = filterSkillsInput.value.split(',').map(s => s.trim()).filter(s => s !== '');
+                newSkills.forEach(newSkill => {
+                    if (!currentFilterSkills.includes(newSkill)) {
+                        currentFilterSkills.push(newSkill);
+                    }
+                });
+                filterSkillsInput.value = '';
+                filterAndSearchJobs();
+            }
+        }
+
+        async function addJob(event) {
+            event.preventDefault();
+            console.log('addJob called');
+
+            const form = event.target;
+            const link = form.querySelector('input[name="link"]').value;
+
+            try {
+                const response = await fetch('/api/add-job', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        link: link,
+                        slot: 0,
+                        required_skills: currentAddJobSkills
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Clear form and skills before hiding
+                    form.reset();
+                    currentAddJobSkills = [];
+                    updateAddJobSkillsDisplay();
+                    
+                    // Clear the skills input field
+                    const skillsInput = document.getElementById('add-job-skills-input');
+                    if (skillsInput) skillsInput.value = '';
+                    
+                    hideAddCard();
+                    await filterAndSearchJobs();
+                    alert('Job added successfully!');
+                } else if (data.manual) {
+                    // Redirect to manual entry
+                    window.location.href = `/manual-entry.html?link=${encodeURIComponent(link)}&slot=0`;
+                } else {
+                    alert('Failed to add job: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error adding job:', error);
+                alert('Network error. Please try again.');
+            }
+        }
+
+        async function updateApplicationStatus(applicationId, newStatus) {
+            try {
+                const response = await fetch(`/api/applications/${applicationId}`, {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ status: newStatus })
+                });
+
+                if (response.ok) {
+                    await filterAndSearchJobs();
+                } else {
+                    alert('Failed to update application status');
+                }
+            } catch (error) {
+                alert('Network error. Please try again.');
+            }
+        }
+
+        async function deleteApplication(jobId) {
+            if (!confirm('Are you sure you want to delete this job and its application?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch(`/api/delete-job/${jobId}`, {
+                    method: 'DELETE'
+                });
+
+                if (response.ok) {
+                    await filterAndSearchJobs();
+                } else {
+                    alert('Failed to delete job and application');
+                }
+            } catch (error) {
+                alert('Network error. Please try again.');
+            }
+        }
+
+        // Check authentication
+        async function checkAuth() {
+            try {
+                const response = await fetch('/api/check-auth');
+                if (!response.ok) {
+                    window.location.href = '/login.html';
+                }
+            } catch (error) {
+                window.location.href = '/login.html';
+            }
+        }
+
+        // Load user data
+        async function loadUserData() {
+            try {
+                const response = await fetch('/api/user');
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.success) {
+                        currentUser = data.user;
+                        console.log('User data loaded:', currentUser);
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading user data:', error);
+            }
+        }
+
+        // Load skills
+        async function loadSkills() {
+            try {
+                const response = await fetch('/api/skills');
+                if (response.ok) {
+                    userSkills = await response.json();
+                    renderSkills();
+                }
+            } catch (error) {
+                console.error('Error loading skills:', error);
+            }
+        }
+
+        // Render skills
+        function renderSkills() {
+            const skillsList = document.getElementById('skills-list');
+            if (!skillsList) return;
+
+            skillsList.innerHTML = '';
+            userSkills.forEach(skill => {
+                const skillItem = document.createElement('div');
+                skillItem.className = 'skill-item';
+                skillItem.innerHTML = `
+                    <span class="skill-name">${skill.skill_name}</span>
+                    ${skill.skill_level ? `<span class="skill-level">${skill.skill_level}</span>` : ''}
+                    <button class="delete-skill-btn" onclick="deleteSkill(${skill.id})">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                `;
+                skillsList.appendChild(skillItem);
+            });
+        }
+
+        // Delete skill
+        async function deleteSkill(skillId) {
+            if (!confirm('Are you sure you want to delete this skill?')) return;
+
+            try {
+                const response = await fetch(`/api/skills/${skillId}`, {
+                    method: 'DELETE'
+                });
+
+                if (response.ok) {
+                    await loadSkills();
+                } else {
+                    alert('Failed to delete skill');
+                }
+            } catch (error) {
+                alert('Network error. Please try again.');
+            }
+        }
+
+        // Filter and search jobs
+        async function filterAndSearchJobs() {
+            const searchTerm = document.getElementById('search-input').value.toLowerCase();
+            const statusFilter = document.getElementById('status-filter').value;
+
+            const queryParams = new URLSearchParams();
+            if (searchTerm) queryParams.append('search', searchTerm);
+            if (statusFilter) queryParams.append('status', statusFilter);
+            currentFilterSkills.forEach(skill => {
+                queryParams.append('skill', skill.toLowerCase());
+            });
+
+            try {
+                const response = await fetch(`/api/applications/search?${queryParams.toString()}`);
+                if (response.ok) {
+                    const filteredApplications = await response.json();
+                    await renderApplications(filteredApplications);
+                }
+            } catch (error) {
+                console.error('Error fetching filtered applications:', error);
+            }
+        }
+
+        // Render applications
+        async function renderApplications(applicationsToRender = applications) {
+            console.log('Rendering applications:', applicationsToRender);
+            const grid = document.getElementById('applications-grid');
+            grid.innerHTML = '';
+
+            if (!applicationsToRender || applicationsToRender.length === 0) {
+                grid.innerHTML = '<p>No job applications found.</p>';
+                document.getElementById('pagination-controls').innerHTML = '';
+                return;
+            }
+
+            // Store all applications for pagination
+            allApplications = applicationsToRender;
+            
+            // Calculate pagination
+            const totalItems = allApplications.length;
+            totalPages = Math.ceil(totalItems / CARDS_PER_PAGE);
+            
+            // Ensure current page is valid
+            if (currentPage >= totalPages) {
+                currentPage = Math.max(0, totalPages - 1);
+            }
+
+            const startIndex = currentPage * CARDS_PER_PAGE;
+            const endIndex = startIndex + CARDS_PER_PAGE;
+            displayedApplications = allApplications.slice(startIndex, endIndex);
+
+            for (const application of displayedApplications) {
+                const card = await createApplicationCard(application);
+                grid.appendChild(card);
+            }
+
+            renderPagination();
+            
+            // Check if we need to highlight a job after rendering
+            const highlightJobId = sessionStorage.getItem('highlightJobId');
+            if (highlightJobId) {
+                console.log('Highlighting job after applications rendered:', highlightJobId);
+                sessionStorage.removeItem('highlightJobId');
+                setTimeout(() => {
+                    highlightJobCard(highlightJobId);
+                }, 500);
+            }
+        }
+
+        // Create application card with skill progress
+        async function createApplicationCard(application) {
+            const card = document.createElement('div');
+            
+            // Check if job should be marked as closed based on deadline
+            let cardClasses = `job-card ${application.application_status.toLowerCase().replace(/\s/g, '-')}`;
+            if (application.job_deadline && new Date(application.job_deadline) < new Date()) {
+                cardClasses += ' closed';
+            }
+            
+            card.className = cardClasses;
+            card.setAttribute('data-job-id', application.job_id);
+            
+            console.log('Created job card with ID:', application.job_id, 'Title:', application.job_title);
+
+            const applicationDate = new Date(application.application_date).toLocaleDateString();
+            
+            // Format deadline with expiration indicator
+            let jobDeadline = 'Not Found';
+            let deadlineClass = '';
+            if (application.job_deadline) {
+                const deadlineDate = new Date(application.job_deadline);
+                const isExpired = deadlineDate < new Date();
+                jobDeadline = deadlineDate.toLocaleDateString();
+                if (isExpired) {
+                    jobDeadline += ' ⚠️ EXPIRED';
+                    deadlineClass = 'expired-deadline';
+                }
+            }
+            const jobStatusBadge = getJobStatusBadge(application.job_status, application.job_deadline);
+
+            // Get required skills array
+            const requiredSkillsArray = application.required_skills ?
+                application.required_skills.split(',').map(s => s.trim()).filter(s => s !== '') : [];
+
+            // Calculate skill match if skill progress is available
+            let progressHtml = '';
+            let tooltipContent = '';
+
+            if (window.skillProgress && requiredSkillsArray.length > 0) {
+                try {
+                    const skillMatchData = skillProgress.calculateSkillMatch(requiredSkillsArray);
+                    progressHtml = skillProgress.createCircularProgress(skillMatchData.percentage);
+                    tooltipContent = createSkillMatchTooltip(skillMatchData);
+                } catch (error) {
+                    console.error('Error calculating skill progress:', error);
+                }
+            }
+
+            card.innerHTML = `
+                <div class="job-header">
+                    <div class="status-dropdown-container">
+                        ${jobStatusBadge}
+                        <select class="status-dropdown" onchange="updateApplicationStatus(${application.application_id}, this.value)">
+                            <option value="Applied" ${application.application_status === 'Applied' ? 'selected' : ''}>Applied</option>
+                            <option value="Under Review" ${application.application_status === 'Under Review' ? 'selected' : ''}>Under Review</option>
+                            <option value="Interview Scheduled" ${application.application_status === 'Interview Scheduled' ? 'selected' : ''}>Interview Scheduled</option>
+                            <option value="Rejected" ${application.application_status === 'Rejected' ? 'selected' : ''}>Rejected</option>
+                            <option value="Offer Extended" ${application.application_status === 'Offer Extended' ? 'selected' : ''}>Offer Extended</option>
+                            <option value="Accepted" ${application.application_status === 'Accepted' ? 'selected' : ''}>Accepted</option>
+                            <option value="Withdrawn" ${application.application_status === 'Withdrawn' ? 'selected' : ''}>Withdrawn</option>
+                        </select>
+                    </div>
+                    ${progressHtml ? `
+                        <div class="skill-progress-wrapper">
+                            <div class="skill-progress-indicator" data-tooltip="${encodeURIComponent(tooltipContent)}">
+                                ${progressHtml}
+                                <div class="progress-label">Skills</div>
+                            </div>
+                        </div>
+                    ` : ''}
+                    <button class="delete-btn" title="Delete Application" onclick="deleteApplication(${application.job_id})">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+
+                <div class="job-content">
+                    <h3 class="job-title">${application.job_title}</h3>
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <i class="fas fa-building"></i>
+                            <span><strong>Company:</strong> ${application.company}</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span class="${deadlineClass}"><strong>Deadline:</strong> ${jobDeadline}</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-hourglass-start"></i>
+                            <span><strong>Applied On:</strong> ${applicationDate}</span>
+                        </div>
+                        ${application.required_skills ? `
+                            <div class="detail-item">
+                                <i class="fas fa-tags"></i>
+                                <span><strong>Required Skills:</strong></span>
+                                <div class="job-card-skills-display">
+                                    ${renderJobSkillCapsules(requiredSkillsArray)}
+                                </div>
+                            </div>
+                        ` : ''}
+                    </div>
+                    <a href="${application.link}" target="_blank" class="view-job-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                        View Job Posting
+                    </a>
+                </div>
+            `;
+
+            return card;
+        }
+
+        // Helper functions
+        function getJobStatusBadge(status, deadline) {
+            // Check if job should be automatically closed based on deadline
+            let actualStatus = status;
+            if (deadline && new Date(deadline) < new Date()) {
+                actualStatus = 'Closed';
+            }
+            
+            const statusClass = actualStatus === 'Open' ? 'status-open' : 'status-closed';
+            return `<span class="job-status-badge ${statusClass}">${actualStatus}</span>`;
+        }
+
+        function renderJobSkillCapsules(skills) {
+            if (!skills || skills.length === 0) return '<p class="no-skills">No skills specified</p>';
+
+            return skills.map(skill => {
+                const isMatched = userSkills.some(userSkill =>
+                    userSkill.skill_name.toLowerCase().includes(skill.toLowerCase()) ||
+                    skill.toLowerCase().includes(userSkill.skill_name.toLowerCase())
+                );
+                const capsuleClass = isMatched ? 'skill-capsule matching' : 'skill-capsule non-matching';
+                return `<span class="${capsuleClass}">${skill}</span>`;
+            }).join('');
+        }
+
+        function createSkillMatchTooltip(matchData) {
+            const { percentage, matchedSkills, missingSkills } = matchData;
+
+            let tooltipContent = `<div class="skill-match-tooltip">`;
+            tooltipContent += `<div class="tooltip-header">Skill Match: ${percentage}%</div>`;
+
+            if (matchedSkills.length > 0) {
+                tooltipContent += `<div class="matched-skills">
+                    <strong>✓ You have:</strong><br>
+                    ${matchedSkills.map(skill => `<span class="skill-tag matched">${skill}</span>`).join(' ')}
+                </div>`;
+            }
+
+            if (missingSkills.length > 0) {
+                tooltipContent += `<div class="missing-skills">
+                    <strong>✗ You need:</strong><br>
+                    ${missingSkills.map(skill => `<span class="skill-tag missing">${skill}</span>`).join(' ')}
+                </div>`;
+            }
+
+            tooltipContent += `</div>`;
+            return tooltipContent;
+        }
+
+        function renderPagination() {
+            // Simple pagination implementation
+            const paginationContainer = document.getElementById('pagination-controls');
+            if (paginationContainer) {
+                paginationContainer.innerHTML = `
+                    <button onclick="previousPage()" ${currentPage === 0 ? 'disabled' : ''}>Previous</button>
+                    <span>Page ${currentPage + 1}</span>
+                    <button onclick="nextPage()" ${currentPage >= totalPages - 1 ? 'disabled' : ''}>Next</button>
+                `;
+            }
+        }
+
+        function previousPage() {
+            if (currentPage > 0) {
+                currentPage--;
+                renderApplications();
+            }
+        }
+
+        function nextPage() {
+            if (currentPage < totalPages - 1) {
+                currentPage++;
+                renderApplications();
+            }
+        }
+
+        // Initialize the dashboard
+        document.addEventListener('DOMContentLoaded', async function () {
+            console.log('DOM loaded, initializing dashboard...');
+
+            try {
+                await checkAuth();
+                await loadUserData();
+
+                // Initialize skill progress if available
+                if (window.skillProgress) {
+                    await skillProgress.loadUserSkills();
+                    skillProgress.initializeSkillProgressTooltips();
+                }
+
+                await loadSkills();
+                await filterAndSearchJobs();
+
+                // Add event listeners
+                document.getElementById('search-input').addEventListener('keyup', filterAndSearchJobs);
+                document.getElementById('status-filter').addEventListener('change', filterAndSearchJobs);
+
+                // Add skill form listener
+                document.getElementById('add-skill-form').addEventListener('submit', async function (e) {
+                    e.preventDefault();
+
+                    const skillName = document.getElementById('skill-name-input').value;
+                    const skillLevel = document.getElementById('skill-level-select').value;
+
+                    try {
+                        const response = await fetch('/api/skills', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                            },
+                            body: JSON.stringify({
+                                skill_name: skillName,
+                                skill_level: skillLevel || null
+                            })
+                        });
+
+                        if (response.ok) {
+                            document.getElementById('skill-name-input').value = '';
+                            document.getElementById('skill-level-select').value = '';
+                            await loadSkills();
+                        } else {
+                            alert('Failed to add skill');
+                        }
+                    } catch (error) {
+                        alert('Network error. Please try again.');
+                    }
+                });
+
+                console.log('Dashboard initialized successfully!');
+
+                // Initialize resume upload functionality
+                initializeResumeUpload();
+
+                // Load resume status
+                loadResumeStatus();
+
+            } catch (error) {
+                console.error('Dashboard initialization error:', error);
+            }
+        });
+
+        // Simple Resume Upload Functions
+        function openResumeUpload() {
+            document.getElementById('resume-file-input').click();
+        }
+
+        async function handleResumeUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            // Validate file type
+            const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('Please select a PDF, DOC, or DOCX file.');
+                return;
+            }
+
+            // Validate file size (5MB limit)
+            const maxSize = 5 * 1024 * 1024;
+            if (file.size > maxSize) {
+                alert('File size must be less than 5MB.');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('resume', file);
+
+            // Show loading
+            const uploadBtn = document.querySelector('.upload-resume-btn');
+            const originalText = uploadBtn.innerHTML;
+            uploadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Uploading...';
+            uploadBtn.disabled = true;
+
+            try {
+                const response = await fetch('/api/resume/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume uploaded successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to upload resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error uploading resume:', error);
+                alert('Network error. Please try again.');
+            } finally {
+                uploadBtn.innerHTML = originalText;
+                uploadBtn.disabled = false;
+                // Clear the file input
+                event.target.value = '';
+            }
+        }
+
+        async function loadResumeStatus() {
+            try {
+                const response = await fetch('/api/resume');
+                const data = await response.json();
+
+                const statusDiv = document.getElementById('resume-status');
+                const viewBtn = document.querySelector('.view-resume-btn');
+                const deleteBtn = document.querySelector('.delete-resume-btn');
+
+                if (data.success && data.resume) {
+                    statusDiv.innerHTML = `
+                        <p><strong>Current Resume:</strong> ${data.resume.filename}</p>
+                        <p><small>Uploaded: ${new Date(data.resume.upload_date).toLocaleDateString()}</small></p>
+                    `;
+                    viewBtn.style.display = 'flex';
+                    deleteBtn.style.display = 'flex';
+                } else {
+                    statusDiv.innerHTML = '<p>No resume uploaded yet</p>';
+                    viewBtn.style.display = 'none';
+                    deleteBtn.style.display = 'none';
+                }
+            } catch (error) {
+                console.error('Error loading resume status:', error);
+            }
+        }
+
+        async function viewResume() {
+            try {
+                const response = await fetch('/api/resume/view');
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    window.open(url, '_blank');
+                } else {
+                    alert('Failed to load resume.');
+                }
+            } catch (error) {
+                console.error('Error viewing resume:', error);
+                alert('Error loading resume.');
+            }
+        }
+
+        async function deleteResume() {
+            if (!confirm('Are you sure you want to delete your resume?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/resume', {
+                    method: 'DELETE'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume deleted successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to delete resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error deleting resume:', error);
+                alert('Network error. Please try again.');
+            }
+        }
+
+        // Resume Upload Functions
+        function initializeResumeUpload() {
+            const uploadArea = document.getElementById('upload-area');
+            const fileInput = document.getElementById('resume-file');
+            const uploadForm = document.getElementById('resume-upload-form');
+
+            // Drag and drop functionality
+            uploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadArea.classList.add('drag-over');
+            });
+
+            uploadArea.addEventListener('dragleave', (e) => {
+                e.preventDefault();
+                uploadArea.classList.remove('drag-over');
+            });
+
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.classList.remove('drag-over');
+                const files = e.dataTransfer.files;
+                if (files.length > 0) {
+                    handleFileSelection(files[0]);
+                }
+            });
+
+            // File input change
+            fileInput.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    handleFileSelection(e.target.files[0]);
+                }
+            });
+
+            // Form submission
+            uploadForm.addEventListener('submit', handleResumeUpload);
+        }
+
+        function handleFileSelection(file) {
+            // Validate file type
+            const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('Please select a PDF, DOC, or DOCX file.');
+                return;
+            }
+
+            // Validate file size (5MB limit)
+            const maxSize = 5 * 1024 * 1024; // 5MB in bytes
+            if (file.size > maxSize) {
+                alert('File size must be less than 5MB.');
+                return;
+            }
+
+            // Show file preview
+            showFilePreview(file);
+        }
+
+        function showFilePreview(file) {
+            const preview = document.getElementById('file-preview');
+            const fileName = preview.querySelector('.file-name');
+            const fileSize = preview.querySelector('.file-size');
+            const uploadBtn = document.getElementById('upload-btn');
+
+            fileName.textContent = file.name;
+            fileSize.textContent = formatFileSize(file.size);
+
+            preview.style.display = 'block';
+            uploadBtn.disabled = false;
+        }
+
+        function removeSelectedFile() {
+            const fileInput = document.getElementById('resume-file');
+            const preview = document.getElementById('file-preview');
+            const uploadBtn = document.getElementById('upload-btn');
+
+            fileInput.value = '';
+            preview.style.display = 'none';
+            uploadBtn.disabled = true;
+        }
+
+        function resetUploadForm() {
+            const fileInput = document.getElementById('resume-file');
+            const preview = document.getElementById('file-preview');
+            const uploadBtn = document.getElementById('upload-btn');
+
+            fileInput.value = '';
+            preview.style.display = 'none';
+            uploadBtn.disabled = true;
+        }
+
+        async function handleResumeUpload(e) {
+            e.preventDefault();
+
+            const fileInput = document.getElementById('resume-file');
+            const uploadBtn = document.getElementById('upload-btn');
+
+            if (!fileInput.files[0]) {
+                alert('Please select a file to upload.');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('resume', fileInput.files[0]);
+
+            // Show loading state
+            uploadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Uploading...';
+            uploadBtn.disabled = true;
+
+            try {
+                const response = await fetch('/api/resume/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume uploaded successfully!');
+                    hideResumeUploadModal();
+                    loadCurrentResume();
+                } else {
+                    alert('Failed to upload resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error uploading resume:', error);
+                alert('Network error. Please try again.');
+            } finally {
+                // Reset button state
+                uploadBtn.innerHTML = '<i class="fas fa-upload"></i> Upload Resume';
+                uploadBtn.disabled = false;
+            }
+        }
+
+        async function loadCurrentResume() {
+            try {
+                const response = await fetch('/api/resume');
+                const data = await response.json();
+
+                const currentResumeSection = document.getElementById('current-resume-section');
+                const resumeName = document.getElementById('current-resume-name');
+                const resumeDate = document.getElementById('current-resume-date');
+
+                if (data.success && data.resume) {
+                    currentResumeSection.style.display = 'block';
+                    resumeName.textContent = data.resume.filename;
+                    resumeDate.textContent = `Uploaded: ${new Date(data.resume.upload_date).toLocaleDateString()}`;
+                } else {
+                    currentResumeSection.style.display = 'none';
+                }
+            } catch (error) {
+                console.error('Error loading current resume:', error);
+            }
+        }
+
+        async function viewCurrentResume() {
+            try {
+                const response = await fetch('/api/resume/view');
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    window.open(url, '_blank');
+                } else {
+                    alert('Failed to load resume.');
+                }
+            } catch (error) {
+                console.error('Error viewing resume:', error);
+                alert('Error loading resume.');
+            }
+        }
+
+        async function deleteCurrentResume() {
+            if (!confirm('Are you sure you want to delete your current resume?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/resume', {
+                    method: 'DELETE'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume deleted successfully!');
+                    loadCurrentResume();
+                } else {
+                    alert('Failed to delete resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error deleting resume:', error);
+                alert('Network error. Please try again.');
+            }
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Simple Resume Upload Functions
+        function openResumeUpload() {
+            document.getElementById('resume-file-input').click();
+        }
+
+        async function handleResumeUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            // Validate file type
+            const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('Please select a PDF, DOC, or DOCX file.');
+                return;
+            }
+
+            // Validate file size (5MB limit)
+            const maxSize = 5 * 1024 * 1024;
+            if (file.size > maxSize) {
+                alert('File size must be less than 5MB.');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('resume', file);
+
+            // Show loading
+            const uploadBtn = document.querySelector('.upload-resume-btn');
+            const originalText = uploadBtn.innerHTML;
+            uploadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Uploading...';
+            uploadBtn.disabled = true;
+
+            try {
+                const response = await fetch('/api/resume/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume uploaded successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to upload resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error uploading resume:', error);
+                alert('Network error. Please try again.');
+            } finally {
+                uploadBtn.innerHTML = originalText;
+                uploadBtn.disabled = false;
+                // Clear the file input
+                event.target.value = '';
+            }
+        }
+
+        async function loadResumeStatus() {
+            try {
+                const response = await fetch('/api/resume');
+                const data = await response.json();
+
+                const statusDiv = document.getElementById('resume-status');
+                const viewBtn = document.querySelector('.view-resume-btn');
+                const deleteBtn = document.querySelector('.delete-resume-btn');
+
+                if (data.success && data.resume) {
+                    statusDiv.innerHTML = `
+                        <p><strong>Current Resume:</strong> ${data.resume.filename}</p>
+                        <p><small>Uploaded: ${new Date(data.resume.upload_date).toLocaleDateString()}</small></p>
+                    `;
+                    viewBtn.style.display = 'flex';
+                    deleteBtn.style.display = 'flex';
+                } else {
+                    statusDiv.innerHTML = '<p>No resume uploaded yet</p>';
+                    viewBtn.style.display = 'none';
+                    deleteBtn.style.display = 'none';
+                }
+            } catch (error) {
+                console.error('Error loading resume status:', error);
+            }
+        }
+
+        async function viewResume() {
+            try {
+                const response = await fetch('/api/resume/view');
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    window.open(url, '_blank');
+                } else {
+                    alert('Failed to load resume.');
+                }
+            } catch (error) {
+                console.error('Error viewing resume:', error);
+                alert('Error loading resume.');
+            }
+        }
+
+        async function deleteResume() {
+            if (!confirm('Are you sure you want to delete your resume?')) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/resume', {
+                    method: 'DELETE'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert('Resume deleted successfully!');
+                    loadResumeStatus();
+                } else {
+                    alert('Failed to delete resume: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error deleting resume:', error);
+                alert('Network error. Please try again.');
+            }
+        }
+
+        // Make functions globally accessible
+        window.showAddCard = showAddCard;
+        window.hideAddCard = hideAddCard;
+        window.showManageSkillsModal = showManageSkillsModal;
+        window.hideManageSkillsModal = hideManageSkillsModal;
+        window.showRecommendedJobsModal = showRecommendedJobsModal;
+        window.hideRecommendedJobsModal = hideRecommendedJobsModal;
+        window.showResumeUploadModal = showResumeUploadModal;
+        window.hideResumeUploadModal = hideResumeUploadModal;
+        window.handleApplyFilters = handleApplyFilters;
+        window.addJob = addJob;
+        window.updateApplicationStatus = updateApplicationStatus;
+        window.deleteApplication = deleteApplication;
+        window.deleteSkill = deleteSkill;
+        window.previousPage = previousPage;
+        window.nextPage = nextPage;
+        window.viewCurrentResume = viewCurrentResume;
+        window.deleteCurrentResume = deleteCurrentResume;
+        window.removeSelectedFile = removeSelectedFile;
+        window.openResumeUpload = openResumeUpload;
+        window.handleResumeUpload = handleResumeUpload;
+        window.viewResume = viewResume;
+        window.deleteResume = deleteResume;
+        window.loadResumeStatus = loadResumeStatus;
+
+        console.log('All functions registered globally');
+
+        // RESUME UPLOAD FEATURE - DO NOT REMOVE
+        function uploadResume() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = '.pdf,.doc,.docx';
+            input.onchange = async function (e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                if (file.size > 5 * 1024 * 1024) {
+                    alert('File too large. Max 5MB allowed.');
+                    return;
+                }
+
+                const formData = new FormData();
+                formData.append('resume', file);
+
+                try {
+                    const response = await fetch('/api/resume/upload', {
+                        method: 'POST',
+                        body: formData
+                    });
+                    const data = await response.json();
+                    if (data.success) {
+                        alert('Resume uploaded successfully!');
+                    } else {
+                        alert('Upload failed: ' + (data.error || 'Unknown error'));
+                    }
+                } catch (error) {
+                    alert('Network error. Please try again.');
+                }
+            };
+            input.click();
+        }
+
+        window.uploadResume = uploadResume;
+    </script>
+
+    <!-- Dark Mode Toggle Script -->
+    <script>
+        // Dark mode toggle functionality
+        function toggleDarkMode() {
+            const body = document.body;
+            const checkbox = document.querySelector('.theme-switch__checkbox');
+            
+            body.classList.toggle('dark-mode');
+            
+            // Save preference to localStorage
+            const isDarkMode = body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDarkMode);
+            
+            // Update checkbox state
+            if (checkbox) {
+                checkbox.checked = isDarkMode;
+            }
+            
+            // Add a fun animation effect
+            if (isDarkMode) {
+                // Create shooting stars effect
+                createShootingStars();
+            }
+        }
+        
+        // Create shooting stars animation for dark mode activation
+        function createShootingStars() {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const star = document.createElement('div');
+                    star.innerHTML = '⭐';
+                    star.style.position = 'fixed';
+                    star.style.left = Math.random() * window.innerWidth + 'px';
+                    star.style.top = '0px';
+                    star.style.fontSize = '20px';
+                    star.style.zIndex = '9999';
+                    star.style.pointerEvents = 'none';
+                    star.style.animation = 'shootingStar 2s ease-out forwards';
+                    
+                    document.body.appendChild(star);
+                    
+                    setTimeout(() => {
+                        star.remove();
+                    }, 2000);
+                }, i * 200);
+            }
+        }
+        
+        // Load saved dark mode preference
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedDarkMode = localStorage.getItem('darkMode');
+            const checkbox = document.querySelector('.theme-switch__checkbox');
+            
+            if (savedDarkMode === 'true') {
+                document.body.classList.add('dark-mode');
+                if (checkbox) checkbox.checked = true;
+            }
+        });
+        
+        // Add shooting star animation CSS
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes shootingStar {
+                0% {
+                    transform: translateY(0) translateX(0) rotate(0deg);
+                    opacity: 1;
+                }
+                100% {
+                    transform: translateY(100vh) translateX(200px) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>  
+  <!-- Notification System Script -->
+    <script>
+        // Notification functions
+        async function loadNotifications() {
+            try {
+                const response = await fetch('/api/notifications/deadlines');
+                if (response.ok) {
+                    const data = await response.json();
+                    console.log('Notification data received:', data);
+                    updateNotificationBell(data.deadlines);
+                } else {
+                    console.error('Failed to load notifications:', response.status);
+                }
+            } catch (error) {
+                console.error('Error loading notifications:', error);
+            }
+        }
+
+        function updateNotificationBell(deadlines) {
+            console.log('Updating notification bell with deadlines:', deadlines);
+            const badge = document.getElementById('notification-badge');
+            const notificationList = document.getElementById('notification-list');
+            
+            if (deadlines && deadlines.length > 0) {
+                console.log('Showing badge with count:', deadlines.length);
+                badge.textContent = deadlines.length;
+                badge.style.display = 'flex';
+                
+                // Populate notification list
+                notificationList.innerHTML = '';
+                deadlines.forEach(deadline => {
+                    const item = document.createElement('div');
+                    item.className = 'notification-item';
+                    
+                    const deadlineDate = new Date(deadline.deadline);
+                    const today = new Date();
+                    const daysUntil = Math.ceil((deadlineDate - today) / (1000 * 60 * 60 * 24));
+                    
+                    let deadlineText = '';
+                    let deadlineClass = 'notification-deadline';
+                    
+                    if (daysUntil < 0) {
+                        deadlineText = `Overdue by ${Math.abs(daysUntil)} day(s)`;
+                    } else if (daysUntil === 0) {
+                        deadlineText = 'Due today';
+                    } else {
+                        deadlineText = `Due in ${daysUntil} day(s)`;
+                        deadlineClass += ' upcoming';
+                    }
+                    
+                    item.innerHTML = `
+                        <div class="notification-job-title">${deadline.title}</div>
+                        <div class="notification-company">${deadline.company}</div>
+                        <div class="${deadlineClass}">
+                            <i class="fas fa-clock"></i>
+                            ${deadlineText}
+                        </div>
+                        <div class="notification-actions">
+                            <button class="notification-btn view-job-notification-btn" onclick="viewJobFromNotification('${deadline.id}')">
+                                View Job (ID: ${deadline.id})
+                            </button>
+                        </div>
+                    `;
+                    
+                    console.log('Created notification for job ID:', deadline.id, 'Title:', deadline.title);
+                    
+                    notificationList.appendChild(item);
+                });
+            } else {
+                badge.style.display = 'none';
+                notificationList.innerHTML = `
+                    <div class="no-notifications">
+                        <i class="fas fa-check-circle"></i>
+                        <div>No upcoming deadlines</div>
+                    </div>
+                `;
+            }
+        }
+
+        function viewJobFromNotification(jobId) {
+            console.log('viewJobFromNotification called with jobId:', jobId);
+            
+            // Close notification dropdown
+            document.getElementById('notification-dropdown').classList.remove('show');
+            
+            // Store the job ID to highlight after page loads
+            sessionStorage.setItem('highlightJobId', jobId);
+            
+            // Always try to highlight immediately first
+            const immediateHighlight = highlightJobCardImmediate(jobId);
+            
+            if (!immediateHighlight) {
+                console.log('Immediate highlight failed, setting up delayed highlight');
+                // If immediate highlight fails, set up delayed highlighting
+                if (window.location.pathname.includes('dashboard')) {
+                    console.log('Already on dashboard, setting up delayed highlight');
+                    // Try multiple times with increasing delays
+                    setTimeout(() => highlightJobCard(jobId), 500);
+                    setTimeout(() => highlightJobCard(jobId), 1000);
+                    setTimeout(() => highlightJobCard(jobId), 2000);
+                } else {
+                    console.log('Navigating to dashboard');
+                    // Navigate to dashboard
+                    window.location.href = '/dashboard.html';
+                }
+            }
+        }
+
+        function highlightJobCardImmediate(jobId) {
+            console.log('highlightJobCardImmediate called with jobId:', jobId);
+            
+            const jobCards = document.querySelectorAll('.job-card');
+            console.log('Found job cards immediately:', jobCards.length);
+            
+            let foundCard = false;
+            jobCards.forEach(card => {
+                const cardJobId = card.getAttribute('data-job-id');
+                if (cardJobId === jobId) {
+                    console.log('Found matching job card immediately, highlighting...');
+                    foundCard = true;
+                    
+                    // Scroll to the job card
+                    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    
+                    // Add highlight effect
+                    card.style.border = '3px solid #667eea';
+                    card.style.boxShadow = '0 0 20px rgba(102, 126, 234, 0.5)';
+                    card.style.transform = 'scale(1.02)';
+                    card.style.transition = 'all 0.3s ease';
+                    
+                    // Remove highlight after 5 seconds
+                    setTimeout(() => {
+                        card.style.border = '';
+                        card.style.boxShadow = '';
+                        card.style.transform = '';
+                    }, 5000);
+                }
+            });
+            
+            return foundCard;
+        }
+
+        function highlightJobCard(jobId) {
+            console.log('highlightJobCard called with jobId:', jobId);
+            
+            // Wait a bit for the page to load if needed
+            setTimeout(() => {
+                const jobCards = document.querySelectorAll('.job-card');
+                console.log('Found job cards:', jobCards.length);
+                
+                let foundCard = false;
+                jobCards.forEach(card => {
+                    const cardJobId = card.getAttribute('data-job-id');
+                    console.log('Checking card with job ID:', cardJobId);
+                    
+                    if (cardJobId === jobId) {
+                        console.log('Found matching job card, highlighting...');
+                        foundCard = true;
+                        
+                        // Scroll to the job card
+                        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        
+                        // Add highlight effect
+                        card.style.border = '3px solid #667eea';
+                        card.style.boxShadow = '0 0 20px rgba(102, 126, 234, 0.5)';
+                        card.style.transform = 'scale(1.02)';
+                        card.style.transition = 'all 0.3s ease';
+                        
+                        // Remove highlight after 5 seconds
+                        setTimeout(() => {
+                            card.style.border = '';
+                            card.style.boxShadow = '';
+                            card.style.transform = '';
+                        }, 5000);
+                    }
+                });
+                
+                if (!foundCard) {
+                    console.log('No matching job card found for ID:', jobId);
+                }
+            }, 1000); // Increased timeout to ensure cards are loaded
+        }
+
+        // Check for job to highlight on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const highlightJobId = sessionStorage.getItem('highlightJobId');
+            if (highlightJobId) {
+                console.log('Found highlightJobId in session storage:', highlightJobId);
+                sessionStorage.removeItem('highlightJobId');
+                
+                // Try multiple times with different delays
+                setTimeout(() => highlightJobCard(highlightJobId), 1000);
+                setTimeout(() => highlightJobCard(highlightJobId), 2000);
+                setTimeout(() => highlightJobCard(highlightJobId), 3000);
+            }
+        });
+
+        // Global function for manual testing
+        window.testHighlight = function(jobId) {
+            console.log('Manual test highlight for job ID:', jobId);
+            highlightJobCard(jobId);
+        };
+
+        // Global function to list all job cards and their IDs
+        window.listJobCards = function() {
+            const jobCards = document.querySelectorAll('.job-card');
+            console.log('=== ALL JOB CARDS ===');
+            jobCards.forEach((card, index) => {
+                const jobId = card.getAttribute('data-job-id');
+                const title = card.querySelector('.job-title')?.textContent || 'No title found';
+                console.log(`${index + 1}. Job ID: ${jobId}, Title: ${title}`);
+            });
+            console.log('Total job cards:', jobCards.length);
+        };
+
+        // Toggle notification dropdown
+        function toggleNotificationDropdown() {
+            const dropdown = document.getElementById('notification-dropdown');
+            dropdown.classList.toggle('show');
+        }
+
+        // Skill suggestion functions
+        async function setupSkillSuggestions() {
+            const skillInput = document.getElementById('skill-name-input');
+            const dropdown = document.getElementById('skill-suggestions-dropdown');
+            
+            if (skillInput && dropdown) {
+                skillInput.addEventListener('input', async function() {
+                    const query = this.value.trim();
+                    if (query.length >= 2) {
+                        try {
+                            const response = await fetch(`/api/suggest-skills?query=${encodeURIComponent(query)}`);
+                            if (response.ok) {
+                                const suggestions = await response.json();
+                                showSkillSuggestions(suggestions, dropdown, skillInput);
+                            }
+                        } catch (error) {
+                            console.error('Error fetching skill suggestions:', error);
+                        }
+                    } else {
+                        dropdown.style.display = 'none';
+                    }
+                });
+            }
+        }
+
+        async function setupAddJobSkillSuggestions() {
+            const skillInput = document.getElementById('add-job-skills-input');
+            const dropdown = document.getElementById('add-job-skill-suggestions-dropdown');
+            
+            if (skillInput && dropdown) {
+                skillInput.addEventListener('input', async function() {
+                    const query = this.value.split(',').pop().trim();
+                    if (query.length >= 2) {
+                        try {
+                            const response = await fetch(`/api/suggest-skills?query=${encodeURIComponent(query)}`);
+                            if (response.ok) {
+                                const suggestions = await response.json();
+                                showSkillSuggestions(suggestions, dropdown, skillInput, true);
+                            }
+                        } catch (error) {
+                            console.error('Error fetching skill suggestions:', error);
+                        }
+                    } else {
+                        dropdown.style.display = 'none';
+                    }
+                });
+
+                skillInput.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ',') {
+                        e.preventDefault();
+                        addSkillFromInput();
+                    }
+                });
+            }
+        }
+
+        function showSkillSuggestions(suggestions, dropdown, input, isCommaList = false) {
+            if (suggestions.length === 0) {
+                dropdown.style.display = 'none';
+                return;
+            }
+
+            dropdown.innerHTML = '';
+            suggestions.forEach(skill => {
+                const item = document.createElement('div');
+                item.className = 'suggestion-item';
+                item.textContent = skill;
+                item.onclick = () => {
+                    if (isCommaList) {
+                        const values = input.value.split(',');
+                        values[values.length - 1] = skill;
+                        input.value = values.join(', ') + ', ';
+                        addSkillFromInput();
+                    } else {
+                        input.value = skill;
+                    }
+                    dropdown.style.display = 'none';
+                };
+                dropdown.appendChild(item);
+            });
+
+            dropdown.style.display = 'block';
+        }
+
+        function addSkillFromInput() {
+            const input = document.getElementById('add-job-skills-input');
+            const skills = input.value.split(',').map(s => s.trim()).filter(s => s !== '');
+            
+            skills.forEach(skill => {
+                if (!currentAddJobSkills.includes(skill)) {
+                    currentAddJobSkills.push(skill);
+                }
+            });
+            
+            input.value = '';
+            updateAddJobSkillsDisplay();
+        }
+
+        function updateAddJobSkillsDisplay() {
+            const display = document.getElementById('add-job-skills-display');
+            if (display) {
+                display.innerHTML = '';
+                currentAddJobSkills.forEach((skill, index) => {
+                    const capsule = document.createElement('span');
+                    capsule.className = 'skill-capsule';
+                    capsule.innerHTML = `
+                        ${skill}
+                        <button type="button" class="delete-capsule-btn" onclick="removeAddJobSkill(${index})">×</button>
+                    `;
+                    display.appendChild(capsule);
+                });
+            }
+        }
+
+        function removeAddJobSkill(index) {
+            currentAddJobSkills.splice(index, 1);
+            updateAddJobSkillsDisplay();
+        }
+
+        // Fix pagination
+        function renderPagination() {
+            const paginationContainer = document.getElementById('pagination-controls');
+            if (!paginationContainer) return;
+
+            const totalItems = allApplications.length;
+            totalPages = Math.ceil(totalItems / CARDS_PER_PAGE);
+
+            if (totalPages <= 1) {
+                paginationContainer.innerHTML = '';
+                return;
+            }
+
+            paginationContainer.innerHTML = `
+                <div class="pagination">
+                    <button class="pagination-btn" onclick="previousPage()" ${currentPage === 0 ? 'disabled' : ''}>
+                        <i class="fas fa-chevron-left"></i> Previous
+                    </button>
+                    <span class="page-info">Page ${currentPage + 1} of ${totalPages}</span>
+                    <button class="pagination-btn" onclick="nextPage()" ${currentPage >= totalPages - 1 ? 'disabled' : ''}>
+                        Next <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            `;
+        }
+
+        function previousPage() {
+            if (currentPage > 0) {
+                currentPage--;
+                renderApplications(allApplications);
+            }
+        }
+
+        function nextPage() {
+            if (currentPage < totalPages - 1) {
+                currentPage++;
+                renderApplications(allApplications);
+            }
+        }
+
+        // Initialize notifications on page load
+        document.addEventListener('DOMContentLoaded', async function() {
+            await loadNotifications();
+            
+            // Set up skill suggestions
+            setupSkillSuggestions();
+            setupAddJobSkillSuggestions();
+            
+            // Set up notification bell click
+            const notificationBell = document.getElementById('notification-bell');
+            if (notificationBell) {
+                notificationBell.addEventListener('click', toggleNotificationDropdown);
+            }
+            
+            // Close notification dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                const bell = document.getElementById('notification-bell');
+                const dropdown = document.getElementById('notification-dropdown');
+                if (bell && dropdown && !bell.contains(e.target)) {
+                    dropdown.classList.remove('show');
+                }
+            });
+            
+            // Refresh notifications every 5 minutes
+            setInterval(loadNotifications, 5 * 60 * 1000);
+        });
+    </script>
