@@ -4098,3 +4098,521 @@ body.dark-mode .no-notifications {
 .nav .theme-switch__container {
     margin-right: 0.5rem;
 }
+
+/* Comprehensive Dark Mode Improvements */
+
+/* Dashboard Menu Dark Mode */
+body.dark-mode .dashboard-menu {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-4);
+    margin-bottom: var(--spacing-6);
+}
+
+body.dark-mode .dashboard-menu .menu-item {
+    color: var(--color-dark-text-muted) !important;
+    background: transparent !important;
+    border: 1px solid transparent !important;
+}
+
+body.dark-mode .dashboard-menu .menu-item:hover {
+    background: rgba(37, 99, 235, 0.1) !important;
+    color: var(--color-primary) !important;
+    border-color: rgba(37, 99, 235, 0.2) !important;
+}
+
+body.dark-mode .dashboard-menu .menu-item.active {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%) !important;
+    color: white !important;
+    border-color: var(--color-primary) !important;
+}
+
+/* Job Cards Enhanced Dark Mode */
+body.dark-mode .job-card {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+body.dark-mode .job-card:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4) !important;
+    border-color: rgba(37, 99, 235, 0.3) !important;
+    transform: translateY(-4px);
+}
+
+body.dark-mode .job-title {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .detail-item {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .detail-item i {
+    color: var(--color-primary) !important;
+}
+
+body.dark-mode .detail-item strong {
+    color: var(--color-dark-text) !important;
+}
+
+/* Status Elements Dark Mode */
+body.dark-mode .status-badge {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .status-dropdown {
+    background: rgba(15, 23, 42, 0.9) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .status-dropdown:focus {
+    border-color: var(--color-primary) !important;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2) !important;
+}
+
+body.dark-mode .status-dropdown:hover {
+    border-color: rgba(51, 65, 85, 0.8) !important;
+}
+
+/* Enhanced Filter Bar Dark Mode */
+body.dark-mode .filter-bar {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .filter-bar input:focus,
+body.dark-mode .filter-bar select:focus {
+    border-color: var(--color-primary) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Skills Display Enhanced Dark Mode */
+body.dark-mode .skills-display-capsules {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .skill-item {
+    background: rgba(37, 99, 235, 0.2) !important;
+    color: var(--color-dark-text) !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+}
+
+/* Notification System Enhanced Dark Mode */
+body.dark-mode .notification-bell {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border-color: rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .notification-bell:hover {
+    background: rgba(51, 65, 85, 0.8) !important;
+    border-color: rgba(51, 65, 85, 0.8) !important;
+}
+
+body.dark-mode .notification-item:hover {
+    background: rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Modal Enhanced Dark Mode */
+body.dark-mode .modal-content {
+    background: rgba(30, 41, 59, 0.95) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .modal-header {
+    border-bottom: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .form-input:focus,
+body.dark-mode .job-link-input:focus,
+body.dark-mode .skills-input:focus {
+    border-color: var(--color-primary) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Calendar Dark Mode Enhancements */
+body.dark-mode .calendar-container {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .calendar-header {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .calendar-grid {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .calendar-table th {
+    color: var(--color-dark-text) !important;
+    border-bottom: 2px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .calendar-table td {
+    border: 1px solid rgba(51, 65, 85, 0.3) !important;
+}
+
+body.dark-mode .calendar-date {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .calendar-date.other-month {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .current-month {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .legend-item {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .deadline-item {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border-left-color: #ef4444 !important;
+}
+
+body.dark-mode .deadline-item.completed {
+    background: rgba(34, 197, 94, 0.2) !important;
+    color: #86efac !important;
+    border-left-color: #22c55e !important;
+}
+
+body.dark-mode .deadline-item.upcoming {
+    background: rgba(251, 146, 60, 0.2) !important;
+    color: #fdba74 !important;
+    border-left-color: #fb923c !important;
+}
+
+body.dark-mode .deadline-item:hover {
+    background: rgba(239, 68, 68, 0.3) !important;
+}
+
+body.dark-mode .deadline-item.completed:hover {
+    background: rgba(34, 197, 94, 0.3) !important;
+}
+
+body.dark-mode .deadline-item.upcoming:hover {
+    background: rgba(251, 146, 60, 0.3) !important;
+}
+
+/* Calendar Modal Dark Mode */
+body.dark-mode .deadline-modal-content {
+    background: rgba(30, 41, 59, 0.95) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .deadline-modal-header {
+    border-bottom: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .deadline-modal-header h3 {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .deadline-detail {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .deadline-detail i {
+    color: var(--color-primary) !important;
+}
+
+body.dark-mode .deadline-detail strong {
+    color: var(--color-dark-text) !important;
+}
+
+/* Pagination Enhanced Dark Mode */
+body.dark-mode .pagination {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .page-info {
+    color: var(--color-dark-text-muted) !important;
+}
+
+/* Add Card Dark Mode */
+body.dark-mode .add-card {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 2px dashed rgba(37, 99, 235, 0.3) !important;
+}
+
+body.dark-mode .add-card:hover {
+    border-color: rgba(37, 99, 235, 0.6) !important;
+    background: rgba(30, 41, 59, 0.95) !important;
+}
+
+body.dark-mode .add-card h3 {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .add-card p {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .add-icon {
+    color: var(--color-primary) !important;
+}
+
+/* Upload Components Dark Mode */
+body.dark-mode .upload-area {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 2px dashed rgba(37, 99, 235, 0.3) !important;
+}
+
+body.dark-mode .upload-area:hover,
+body.dark-mode .upload-area.drag-over {
+    border-color: rgba(37, 99, 235, 0.6) !important;
+    background: rgba(37, 99, 235, 0.1) !important;
+}
+
+body.dark-mode .upload-area h4 {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .upload-area p {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .upload-icon {
+    color: var(--color-primary) !important;
+}
+
+/* File Preview Dark Mode */
+body.dark-mode .file-preview {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .file-name {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .file-size {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode .file-icon {
+    color: #ef4444 !important;
+}
+
+/* Resume Info Dark Mode */
+body.dark-mode .current-resume-info {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .current-resume-info h4 {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .resume-details span {
+    color: var(--color-dark-text-muted) !important;
+}
+
+/* Form Labels Dark Mode */
+body.dark-mode .form-label {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode .form-group label {
+    color: var(--color-dark-text) !important;
+}
+
+/* Enhanced Header Dark Mode */
+body.dark-mode .header {
+    background: rgba(30, 41, 59, 0.95) !important;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(51, 65, 85, 0.5) !important;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Dashboard Header Enhanced */
+body.dark-mode .dashboard-header {
+    background: rgba(30, 41, 59, 0.9) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .dashboard-header h2 {
+    color: var(--color-dark-text) !important;
+}
+
+/* Ensure all text is visible in dark mode */
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode h6 {
+    color: var(--color-dark-text) !important;
+}
+
+body.dark-mode p {
+    color: var(--color-dark-text-muted) !important;
+}
+
+body.dark-mode span {
+    color: inherit !important;
+}
+
+/* Smooth transitions for dark mode */
+body.dark-mode * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+/* Calendar Navigation Dark Mode */
+body.dark-mode .calendar-nav {
+    margin-bottom: var(--spacing-6);
+}
+
+body.dark-mode .nav-btn {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .nav-btn:hover {
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4) !important;
+    border-color: var(--color-primary) !important;
+}
+
+body.dark-mode .back-to-dashboard {
+    background: linear-gradient(135deg, var(--color-success) 0%, #16a34a 100%) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .back-to-dashboard:hover {
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.4) !important;
+    border-color: var(--color-success) !important;
+}
+
+/* Job Status Badge Enhanced Dark Mode */
+body.dark-mode .job-status-badge {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .job-status-badge.status-open {
+    background: rgba(34, 197, 94, 0.2) !important;
+    color: #86efac !important;
+    border-color: rgba(34, 197, 94, 0.3) !important;
+}
+
+body.dark-mode .job-status-badge.status-closed {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border-color: rgba(239, 68, 68, 0.3) !important;
+}
+
+/* Skill Capsules Enhanced Dark Mode */
+body.dark-mode .skill-capsule.matching {
+    background: linear-gradient(135deg, 
+        rgba(34, 197, 94, 0.9) 0%, 
+        rgba(21, 128, 61, 0.9) 50%, 
+        rgba(20, 83, 45, 0.9) 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+body.dark-mode .skill-capsule.non-matching {
+    background: linear-gradient(135deg, 
+        rgba(239, 68, 68, 0.9) 0%, 
+        rgba(220, 38, 38, 0.9) 50%, 
+        rgba(185, 28, 28, 0.9) 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+body.dark-mode .job-card-skill-capsule.matching {
+    background: rgba(34, 197, 94, 0.2) !important;
+    color: #86efac !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+body.dark-mode .job-card-skill-capsule.non-matching {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+/* Modal Skill Capsules Dark Mode */
+body.dark-mode .modal-skill-capsule.matching {
+    background: rgba(34, 197, 94, 0.2) !important;
+    color: #86efac !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+body.dark-mode .modal-skill-capsule.non-matching {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+/* Ensure proper contrast for all interactive elements */
+body.dark-mode button:not(.add-new-btn):not(.manage-skills-btn):not(.recommendations-btn):not(.nav-btn):not(.back-to-dashboard):not(.mark-complete-btn):not(.view-job-btn):not(.upload-btn):not(.browse-btn) {
+    background: rgba(30, 41, 59, 0.8) !important;
+    color: var(--color-dark-text) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode button:hover:not(.add-new-btn):not(.manage-skills-btn):not(.recommendations-btn):not(.nav-btn):not(.back-to-dashboard):not(.mark-complete-btn):not(.view-job-btn):not(.upload-btn):not(.browse-btn) {
+    background: rgba(51, 65, 85, 0.8) !important;
+    border-color: rgba(51, 65, 85, 0.8) !important;
+}
+
+/* Close button dark mode */
+body.dark-mode .close-btn {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+body.dark-mode .close-btn:hover {
+    background: rgba(239, 68, 68, 0.3) !important;
+    color: #f87171 !important;
+}
+
+/* Delete button dark mode */
+body.dark-mode .delete-btn,
+body.dark-mode .delete-resume-btn,
+body.dark-mode .remove-file-btn {
+    background: rgba(239, 68, 68, 0.2) !important;
+    color: #fca5a5 !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+body.dark-mode .delete-btn:hover,
+body.dark-mode .delete-resume-btn:hover,
+body.dark-mode .remove-file-btn:hover {
+    background: rgba(239, 68, 68, 0.3) !important;
+    color: #f87171 !important;
+}
+
+/* Cancel button dark mode */
+body.dark-mode .cancel-btn {
+    background: rgba(30, 41, 59, 0.8) !important;
+    color: var(--color-dark-text-muted) !important;
+    border: 1px solid rgba(51, 65, 85, 0.5) !important;
+}
+
+body.dark-mode .cancel-btn:hover {
+    background: rgba(51, 65, 85, 0.8) !important;
+    color: var(--color-dark-text) !important;
+}
